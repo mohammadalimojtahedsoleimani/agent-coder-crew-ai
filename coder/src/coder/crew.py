@@ -5,7 +5,7 @@ from .tools.sandbox_tools import sandbox_tools
 # If you want to run a snippet of code before or after the crew starts,
 # you can use the @before_kickoff and @after_kickoff decorators
 # https://docs.crewai.com/concepts/crews#example-crew-class-with-decorators
-
+from pathlib import Path
 import os
 from dotenv import load_dotenv
 
@@ -20,7 +20,7 @@ custom_llm = LLM(
 )
 
 
-CrewBase
+@CrewBase
 class Coder():
     """Coder crew"""
 
